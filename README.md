@@ -10,3 +10,7 @@ Live demo: https://linhchicot.github.io/llm-json-clean/
 More tools: [Linh Web](https://github.com/linhchicot/linh-web) · [Sentinel Agents](https://github.com/linhchicot/sentinel-agents) · [SiteWatch](https://chicotlinh.gumroad.com/l/tntxy)
 
 MIT — Lính Chí Cốt
+
+---
+
+🐱 **Cat Dev** by Lính Chí Cốt · [Store](https://chicotlinh.gumroad.com/) · [GitHub](https://github.com/linhchicot)
